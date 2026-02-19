@@ -1,0 +1,8 @@
+gymnasium
+stable-baselines3[extra]
+torch
+pygame
+numpy
+matplotlib
+flask
+pillow
